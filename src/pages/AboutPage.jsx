@@ -226,7 +226,7 @@ function AboutPage({ language }) {
         description={copy.seoDescription}
         path="/uber-mera"
         lang={locale}
-        keywords="Ueber MERA, Kosmetik Philosophie, Viviane Rovito, Beauty Salon Dietikon, MERA Werte"
+        keywords="Ueber MERA, Kosmetik Philosophie, Viviane Rovito, Beauty Salon Zürich, MERA Werte"
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'AboutPage',

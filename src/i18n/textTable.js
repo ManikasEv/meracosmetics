@@ -36,8 +36,8 @@ export const TEXT_TABLE = [
   {
     key: 'concept.text2',
     de: 'In meinem Studio schaffe ich für Sie ein Umfeld, in dem Sie sich vollkommen entspannen können, während Ihre individuellen Wünsche im Zentrum stehen.',
-    en: 'In my private studio in Dietikon, I personally guide you on your path to restoration. Swiss precision meets a deep understanding of individual needs.',
-    gr: 'Στον ιδιωτικό μου χώρο στο Dietikon, σε συνοδεύω προσωπικά στην πορεία προς τη δική σου αναζωογόνηση. Η ελβετική ακρίβεια συναντά την κατανόηση των προσωπικών αναγκών.',
+    en: 'In my private studio in Zürich, I personally guide you on your path to restoration. Swiss precision meets a deep understanding of individual needs.',
+    gr: 'Στον ιδιωτικό μου χώρο στη Ζυρίχη, σε συνοδεύω προσωπικά στην πορεία προς τη δική σου αναζωογόνηση. Η ελβετική ακρίβεια συναντά την κατανόηση των προσωπικών αναγκών.',
   },
 
   { key: 'philosophy.tag', de: 'Philosophie', en: 'Philosophy', gr: 'Φιλοσοφία' },
@@ -51,8 +51,8 @@ export const TEXT_TABLE = [
   {
     key: 'philosophy.text2',
     de: 'Mit Leidenschaft und höchstem Qualitätsanspruch begleite ich Sie in privater Atmosphäre auf dem Weg zu Ihrem ganz eigenen Wohlbefinden.',
-    en: 'In my private studio in Dietikon, I personally guide you on your path to restoration. Swiss precision meets a deep understanding of individual needs.',
-    gr: 'Στον ιδιωτικό μου χώρο στο Dietikon, σε συνοδεύω προσωπικά στην πορεία προς τη δική σου αναζωογόνηση. Η ελβετική ακρίβεια συναντά την κατανόηση των προσωπικών αναγκών.',
+    en: 'In my private studio in Zürich, I personally guide you on your path to restoration. Swiss precision meets a deep understanding of individual needs.',
+    gr: 'Στον ιδιωτικό μου χώρο στη Ζυρίχη, σε συνοδεύω προσωπικά στην πορεία προς τη δική σου αναζωογόνηση. Η ελβετική ακρίβεια συναντά την κατανόηση των προσωπικών αναγκών.',
   },
 
   { key: 'values.nature', de: 'Natürlichkeit', en: 'Naturalness', gr: 'Φυσικότητα' },

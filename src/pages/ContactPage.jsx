@@ -258,7 +258,7 @@ function ContactPage({ language }) {
         description={copy.seoDescription}
         path="/kontakt"
         lang={locale}
-        keywords="Kontakt MERA Cosmetics, Kosmetik Dietikon, Oeffnungszeiten, WhatsApp, Termin"
+        keywords="Kontakt MERA Cosmetics, Kosmetik Zürich, Oeffnungszeiten, WhatsApp, Termin"
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'ContactPage',
